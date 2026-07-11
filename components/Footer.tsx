@@ -5,25 +5,25 @@ import { Link as LinkIcon, X as TwitterIcon, Send, Video, GitBranch, ArrowUpRigh
 
 const companyLinks = [
     { label: "About", href: "#about" },
-    { label: "Vision", href: "#about" },
+    { label: "Vision", href: "#hero" },
     { label: "Technology", href: "#services" },
-    { label: "Ecosystem", href: "#about" },
+    // { label: "Ecosystem", href: "#about" },
     { label: "Contact", href: "#contact" },
 ];
 
 const ecosystemLinks = [
-    { label: "MST Blockchain", href: "#" },
-    { label: "Whitepaper", href: "#" },
-    { label: "Validator Portal", href: "#" },
-    { label: "Developer Resources", href: "#" },
+    { label: "MST Blockchain", href: "https://mstblockchain.com/" },
+    { label: "Whitepaper", href: "https://github.com/mst-chain/whitepaper/blob/main/WHITEPAPER.md" },
+    { label: "Validator Portal", href: "https://mstblockchain.com/portal" },
+    { label: "Developer Resources", href: "https://docs.mstblockchain.com/" },
 ];
 
 const socialLinks = [
-    { label: "LinkedIn", href: "#", icon: LinkIcon },
-    { label: "X (Twitter)", href: "#", icon: TwitterIcon },
-    { label: "Telegram", href: "#", icon: Send },
-    { label: "YouTube", href: "#", icon: Video },
-    { label: "GitHub", href: "#", icon: GitBranch },
+    { label: "LinkedIn", href: "https://www.linkedin.com/company/mstblockchain/", icon: LinkIcon },
+    { label: "X (Twitter)", href: "https://x.com/MSTBlockchain", icon: TwitterIcon },
+    { label: "Telegram", href: "https://t.me/mstblockchainchat", icon: Send },
+    { label: "YouTube", href: "https://www.youtube.com/@MST_Blockchain", icon: Video },
+    { label: "GitHub", href: "https://github.com/mst-chain/whitepaper/blob/main/WHITEPAPER.md", icon: GitBranch },
 ];
 
 export default function Footer() {

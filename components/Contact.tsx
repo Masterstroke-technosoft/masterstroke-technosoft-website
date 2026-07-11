@@ -5,7 +5,7 @@ import { Mail, MapPin, Phone, ArrowUpRight } from "lucide-react";
 import { motion } from "framer-motion";
 
 const contactInfo = [
-    { Icon: Mail, label: "Email", value: "info@masterstroketechnosoft.com", href: "mailto:info@masterstroketechnosoft.com" },
+    { Icon: Mail, label: "Email", value: "support@masterstroketechnosoft.com", href: "mailto:info@masterstroketechnosoft.com" },
     { Icon: MapPin, label: "Office", value: "Kohinoor World Towers, Old Mumbai - Pune Hwy, opp. Vijay Sales, Pimpri Colony, Pune, Maharashtra 411019, India", href: "#" },
 ];
 
@@ -325,6 +325,7 @@ export default function Contact() {
             company: formData.get("company"),
             email: formData.get("email"),
             phone: formData.get("phone"),
+            helpWith: formData.get("helpWith"),
             message: formData.get("message"),
             timestamp: new Date().toISOString(),
         };
@@ -426,7 +427,7 @@ export default function Contact() {
                     </div>
 
                     {/* ══ RIGHT — form ══ */}
-                    <div id="contact-form-card" className="bg-white border border-gray-200 rounded-2xl p-6 sm:p-8 md:p-10 shadow-2xl relative z-10">
+                    <div id="contact-form-card" className="bg-white border border-gray-200 rounded-2xl p-6 sm:p-8 md:p-10 shadow-2xl relative z-10 lg:-translate-y-16">
 
                         <div className="relative z-10">
                             {submitted ? (
@@ -463,6 +464,39 @@ export default function Contact() {
                                     <div className="grid sm:grid-cols-2 gap-5">
                                         <FormField label="Email" name="email" type="email" placeholder="Your@company.com" required focused={focused} setFocused={setFocused} />
                                         <FormField label="Phone" name="phone" placeholder="+91 00000 00000" focused={focused} setFocused={setFocused} />
+                                    </div>
+
+                                    {/* Help drop down */}
+                                    <div>
+                                        <label className={`body-text block text-[11px] font-bold tracking-[0.15em] uppercase mb-3 transition-colors duration-200 ${focused === "helpWith" ? "text-red-500" : "text-gray-700"}`}>
+                                            What can we help you with?<span className="text-red-500 ml-0.5">*</span>
+                                        </label>
+                                        <div className="relative">
+                                            <select
+                                                name="helpWith"
+                                                required
+                                                defaultValue=""
+                                                onFocus={() => setFocused("helpWith")}
+                                                onBlur={() => setFocused(null)}
+                                                className={`
+                                                    body-text w-full h-12 px-4 rounded-xl border text-[14px] text-gray-900
+                                                    bg-white outline-none transition-colors duration-200 appearance-none cursor-pointer
+                                                    ${focused === "helpWith" ? "border-red-500 bg-white ring-1 ring-red-500" : "border-gray-300 bg-white"}
+                                                `}
+                                            >
+                                                <option value="" disabled>Select an option</option>
+                                                <option value="Partnership">Partnership</option>
+                                                <option value="Development Inquiry">Development Inquiry</option>
+                                                <option value="Validator Program">Validator Program</option>
+                                                <option value="General Question">General Question</option>
+                                                <option value="Other">Other</option>
+                                            </select>
+                                            <div className="absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-gray-400">
+                                                <svg width="10" height="6" viewBox="0 0 10 6" fill="none">
+                                                    <path d="M1 1l4 4 4-4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+                                                </svg>
+                                            </div>
+                                        </div>
                                     </div>
 
 

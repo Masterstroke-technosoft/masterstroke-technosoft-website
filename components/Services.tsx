@@ -11,29 +11,35 @@ import {
 const services = [
     {
         icon: Code2,
-        title: "Smart Contracts",
+        title: "MST Blockchain",
         description:
-            "Build transparent, automated, and trustless digital agreements that power decentralized applications across the MST ecosystem.",
+            "Our flagship Layer 1 network - the foundation everything else is built on. Engineered for security, scalability, and real-world performance, MST Blockchain powers the ecosystem of tools and applications built around it. ",
     },
     {
         icon: Blocks,
-        title: "Blockchain Development",
+        title: "BridgeKey",
         description:
-            "Smart contracts, dApps and Web3 infrastructure powered by MST Blockchain.",
+            "A cross-chain bridging solution that enables secure, seamless asset transfers between MST Blockchain and other networks. Built for developers and platforms that need interoperability without compromising security.",
         accent: true,
     },
     {
         icon: Globe,
-        title: "Validator Network",
+        title: "Chain Pay",
         description:
-            "A decentralized validator ecosystem securing the blockchain through participation, governance, and transaction validation.",
+            "A blockchain-powered payments solution designed for fast, secure digital transactions. Built to bring the speed and transparency of decentralized infrastructure to everyday payment flows.",
     },
     {
         icon: Smartphone,
-        title: "Web3 Ecosystem",
+        title: "Rapidex",
         description:
-            "Supporting developers, digital assets, decentralized applications, wallets, governance, and future blockchain innovation.",
+            " A high-performance trading and exchange platform built on MST Blockchain, designed for speed, reliability, and low-latency transactions in the Web3 trading space. ",
     },
+    {
+        icon: Code2,
+        title: "MST Academy",
+        description:
+            "Our education initiative. Built to help developers, validators, and blockchain enthusiasts learn to build on and contribute to the MST ecosystem, through accessible resources and hands-on learning.",
+    }
 ];
 
 export default function Services() {
@@ -63,15 +69,15 @@ export default function Services() {
 
                 <div className="h-px bg-white/[0.07] mb-10" />
 
-                {/* Grid — 4 cards, single row */}
-                <div className="grid sm:grid-cols-2 xl:grid-cols-4 gap-px bg-white/[0.07] rounded-xl overflow-hidden border border-white/[0.07]">
+                {/* Grid — 5 cards, single row */}
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-px bg-white/[0.07] rounded-xl overflow-hidden border border-white/[0.07]">
                     {services.map((service, i) => {
                         const Icon = service.icon;
                         return (
                             <div
                                 key={i}
                                 className={`
-                  group relative flex flex-col justify-between p-7 min-h-[220px]
+                  group relative flex flex-col p-7 min-h-[280px] h-full
                   transition-colors duration-200 cursor-pointer
                   ${service.accent
                                         ? "bg-red-600 hover:bg-red-500"
@@ -79,7 +85,7 @@ export default function Services() {
                                     }
                 `}
                             >
-                                <div className="flex items-start justify-between mb-10">
+                                <div className="flex items-start justify-between mb-8">
                                     <Icon
                                         size={22}
                                         className={service.accent ? "text-white" : "text-red-500"}
@@ -90,8 +96,8 @@ export default function Services() {
                                         className={`opacity-0 group-hover:opacity-100 transition-opacity duration-200 ${service.accent ? "text-white" : "text-gray-500"}`}
                                     />
                                 </div>
-                                <div>
-                                    <h3 className="section-heading text-[16px] font-bold text-white mb-2.5 leading-snug">
+                                <div className="flex-grow flex flex-col">
+                                    <h3 className="section-heading text-[16px] font-bold text-white mb-2.5 leading-snug min-h-[48px] flex items-start">
                                         {service.title}
                                     </h3>
                                     <p className={`body-text text-[13px] leading-[1.65] ${service.accent ? "text-red-100" : "text-gray-500"}`}>

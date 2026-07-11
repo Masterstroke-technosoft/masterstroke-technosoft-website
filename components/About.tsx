@@ -261,10 +261,16 @@ export default function About() {
                         {/* Body */}
                         <div className="body-text space-y-4 text-[14px] sm:text-[15px] text-gray-800 leading-[1.6] sm:leading-[1.75] max-w-[100%] sm:max-w-[460px] mb-10">
                             <p>
-                                Masterstroke Technosoft Pvt. Ltd. was established with a vision to redefine how digital systems create, exchange, and protect value. Rather than building isolated software products, we focus on creating foundational technologies that enable transparent, decentralized, and scalable digital ecosystems.
+                                Masterstroke Technosoft Pvt. Ltd. develops foundational blockchain infrastructure
+                                designed to support the secure creation, exchange, and protection of digital value.
+                                Our work is centered on building the technology layer beneath decentralized
+                                ecosystems. Not standalone applications, but the infrastructure that supports them.
+
                             </p>
                             <p>
-                                As the organization behind MST Blockchain, our work is centered on solving real-world challenges through distributed ledger technology. We believe blockchain should be practical, accessible, and capable of supporting enterprises, developers, governments, and individuals alike.
+                                As the organization behind MST Blockchain, we apply distributed ledger technology
+                                to solve practical challenges across enterprise, government, developer, and individual use cases.
+
                             </p>
                         </div>
 
