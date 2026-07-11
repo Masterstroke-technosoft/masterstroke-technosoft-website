@@ -4,7 +4,7 @@ import { useRef, useEffect } from "react";
 import { ArrowUpRight } from "lucide-react";
 
 const stats = [
-    { value: "5+", label: "Projects delivered" },
+    { value: "3+", label: "Projects delivered" },
     { value: "2+", label: "Years in business" },
     { value: "99.99%", label: "Uptime SLA" },
     { value: "40+", label: "Engineers" },

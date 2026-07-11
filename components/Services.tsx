@@ -14,6 +14,7 @@ const services = [
         title: "MST Blockchain",
         description:
             "Our flagship Layer 1 network - the foundation everything else is built on. Engineered for security, scalability, and real-world performance, MST Blockchain powers the ecosystem of tools and applications built around it. ",
+        href: "https://mstblockchain.com/",
     },
     {
         icon: Blocks,
@@ -21,24 +22,14 @@ const services = [
         description:
             "A cross-chain bridging solution that enables secure, seamless asset transfers between MST Blockchain and other networks. Built for developers and platforms that need interoperability without compromising security.",
         accent: true,
-    },
-    {
-        icon: Globe,
-        title: "Chain Pay",
-        description:
-            "A blockchain-powered payments solution designed for fast, secure digital transactions. Built to bring the speed and transparency of decentralized infrastructure to everyday payment flows.",
-    },
-    {
-        icon: Smartphone,
-        title: "Rapidex",
-        description:
-            " A high-performance trading and exchange platform built on MST Blockchain, designed for speed, reliability, and low-latency transactions in the Web3 trading space. ",
+        href: "https://bridgekey.io/",
     },
     {
         icon: Code2,
         title: "MST Academy",
         description:
             "Our education initiative. Built to help developers, validators, and blockchain enthusiasts learn to build on and contribute to the MST ecosystem, through accessible resources and hands-on learning.",
+        href: "https://staging-course.masterstroke.academy/",
     }
 ];
 
@@ -69,16 +60,19 @@ export default function Services() {
 
                 <div className="h-px bg-white/[0.07] mb-10" />
 
-                {/* Grid — 5 cards, single row */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-px bg-white/[0.07] rounded-xl overflow-hidden border border-white/[0.07]">
+                {/* Grid — 3 cards, single row */}
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-px bg-white/[0.07] rounded-xl overflow-hidden border border-white/[0.07]">
                     {services.map((service, i) => {
                         const Icon = service.icon;
                         return (
-                            <div
+                            <a
                                 key={i}
+                                href={service.href}
+                                target={service.href !== "#" ? "_blank" : undefined}
+                                rel={service.href !== "#" ? "noopener noreferrer" : undefined}
                                 className={`
                   group relative flex flex-col p-7 min-h-[280px] h-full
-                  transition-colors duration-200 cursor-pointer
+                  transition-colors duration-200 cursor-pointer decoration-none
                   ${service.accent
                                         ? "bg-red-600 hover:bg-red-500"
                                         : "bg-[#181818] hover:bg-[#1f1f1f]"
@@ -104,7 +98,7 @@ export default function Services() {
                                         {service.description}
                                     </p>
                                 </div>
-                            </div>
+                            </a>
                         );
                     })}
                 </div>
