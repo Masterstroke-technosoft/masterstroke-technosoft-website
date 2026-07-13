@@ -5,8 +5,8 @@ import { useState, useRef, useEffect } from "react";
 const testimonials = [
     {
         quote:
-            "Our research into Layer 1 architectures pointed us toward MST Blockchain for its consensus efficiency. The team was transparent about trade-offs, which is rare in this space.",
-        name: "Blockchain Researcher,",
+            "I've been working at MST Blockchain and it's been a great learning experience. The team is supportive, the work environment is collaborative, and I've had opportunities to work on innovative blockchain and Web3 projects that have helped me grow professionally.",
+        name: "David Johnson",
         role: "Web3 Ecosystem",
         company: " Academic Institution ",
         initials: "BR",
@@ -14,8 +14,8 @@ const testimonials = [
     },
     {
         quote:
-            "Deploying smart contracts on MST Blockchain felt intuitive from day one. The tooling is well thought out, and gas efficiency has genuinely helped our margins.",
-        name: "Smart Contract Developer",
+            "MST Blockchain is a progressive organization with a clear vision and strong leadership. The work environment is professional, collaborative, and encourages continuous learning. Employees are supported in their growth, and innovation is truly valued. A great place to build a career in the blockchain and tech space.",
+        name: "Sophia Davis",
         role: "Developer Community",
         company: "Community Feedback",
         initials: "SD",
@@ -23,8 +23,8 @@ const testimonials = [
     },
     {
         quote:
-            "We evaluated multiple chains before choosing MST Blockchain for our payment rails. The scalability and security balance was exactly what our compliance team needed.",
-        name: "Enterprise Architect",
+            "Professional team, excellent support, and quality service. They are responsive, knowledgeable, and focused on delivering the best solutions. Great experience overall!",
+        name: "Amelia Taylor",
         role: "Blockchain Analyst",
         company: "Digital Payments ",
         initials: "EA",
@@ -32,8 +32,8 @@ const testimonials = [
     },
     {
         quote:
-            "Our research team appreciated the transparency around consensus mechanisms and governance. It's engineering-first, not marketing-first.",
-        name: "Research Analyst",
+            "MST's tech infrastructure is so amazing, they have developed India's first ecosystem on India's first L1 chain.",
+        name: "Michael Brown",
         role: "Network Participant",
         company: "Crypto Research Firm",
         initials: "RA",
@@ -41,8 +41,8 @@ const testimonials = [
     },
     {
         quote:
-            "As a developer, the API reliability has meant fewer late nights debugging infrastructure issues that's worth more than any feature list.",
-        name: "Backend Developer",
+            "Working here has been a great experience. Supportive team, good work environment, and nice learning opportunities.Happy to work here.",
+        name: "Emily Wilson",
         role: "Developer Community",
         company: "Fintech ",
         initials: "BD",
@@ -51,7 +51,7 @@ const testimonials = [
     {
         quote:
             "Becoming a validator meant putting real capital behind the network's reliability. A year in, that decision has paid off, both technically and financially.",
-        name: "Validator Operator",
+        name: "Grace White",
         role: "Institutional Staking Provider",
         company: "Institutional Staking Provider",
         initials: "VO",
@@ -60,7 +60,7 @@ const testimonials = [
     {
         quote:
             "We've operated validator nodes for three networks simultaneously, and this is the one with the fewest support tickets. That says a lot about infrastructure quality.",
-        name: "Validator Operator",
+        name: "Matthew Anderson",
         role: "Blockchain Community",
         company: "Community Perspective",
         initials: "VO",
@@ -69,7 +69,7 @@ const testimonials = [
     {
         quote:
             "Rapidex's API reliability has meant our trading bots run with minimal downtime — that's rare in this space.",
-        name: "Quantitative Developer",
+        name: "Vikrant Kumaar",
         role: "Developer",
         company: "MST Ecosystem",
         initials: "QD",

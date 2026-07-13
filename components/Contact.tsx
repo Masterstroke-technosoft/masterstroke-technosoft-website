@@ -5,7 +5,7 @@ import { Mail, MapPin, Phone, ArrowUpRight } from "lucide-react";
 import { motion } from "framer-motion";
 
 const contactInfo = [
-    { Icon: Mail, label: "Email", value: "support@masterstroketechnosoft.com", href: "mailto:info@masterstroketechnosoft.com" },
+    { Icon: Mail, label: "Email", value: "support@mstblockchain.com", href: "mailto:info@masterstroketechnosoft.com" },
     { Icon: MapPin, label: "Office", value: "Kohinoor World Towers, Old Mumbai - Pune Hwy, opp. Vijay Sales, Pimpri Colony, Pune, Maharashtra 411019, India", href: "#" },
 ];
 
@@ -335,7 +335,7 @@ export default function Contact() {
 
         // Submit to Google Sheet URL (asynchronously)
         let fetchPromise: Promise<any> = Promise.resolve();
-        const sheetUrl = "#"; // Replace with Google Sheets Web App URL
+        const sheetUrl: string = "https://script.google.com/macros/s/AKfycbwo9QBwGg1jfBTU2pOnfizRZGarFW6SjSFU8zpDzhHJlZ0JcT1F9Am-hNcLt3biK1xL_A/exec";
         if (sheetUrl && sheetUrl !== "#") {
             fetchPromise = fetch(sheetUrl, {
                 method: "POST",
