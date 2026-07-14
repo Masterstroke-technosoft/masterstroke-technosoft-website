@@ -232,7 +232,7 @@ export default function About() {
                             <div>
                                 <p className="body-text text-[11px] text-gray-600 uppercase tracking-widest mb-1">Est.</p>
                                 <p className="section-heading text-[48px] font-extrabold text-white leading-none tracking-tight">
-                                    2023
+                                    2024
                                 </p>
                             </div>
                             <a
@@ -293,7 +293,7 @@ export default function About() {
                     <div
                         key={label}
                         className={`
-              group px-6 sm:px-10 lg:px-12 py-8 sm:py-10 flex flex-col justify-center
+              group px-6 sm:px-10 lg:px-12 py-8 sm:py-10 flex flex-col justify-center items-center text-center
               border-gray-200 
               hover:bg-red-500 transition-colors duration-200 cursor-default
               ${i % 2 === 0 ? "border-r" : "border-r-0 lg:border-r"}

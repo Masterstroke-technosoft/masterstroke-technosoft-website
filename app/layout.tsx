@@ -19,7 +19,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Masterstroke Technosoft",
+  title: "Masterstroke Technosoft Pvt. Ltd.",
   description: "Masterstroke Technosoft Pvt. Ltd.",
   icons: {
     icon: "/mst.png",
