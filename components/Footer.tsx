@@ -159,7 +159,7 @@ export default function Footer() {
                 <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-[3.5fr_1fr_1fr_1fr] gap-10 lg:gap-16 pt-12 lg:pt-16 pb-10 lg:pb-0 border-b border-white/[0.06]">
 
                     {/* Brand */}
-                    <div className="max-w-sm col-span-2 md:col-span-4 lg:col-span-1 mb-4 lg:mb-0">
+                    <div className="w-full md:max-w-sm col-span-2 md:col-span-4 lg:col-span-1 mb-4 lg:mb-0 flex justify-center md:justify-start lg:block">
                         <Link href="/" target="_blank" rel="noopener noreferrer" className="inline-block">
                             <img
                                 src="/mst-logo.png"
