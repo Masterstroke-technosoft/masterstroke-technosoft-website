@@ -11,25 +11,22 @@ import {
 const services = [
     {
         icon: Code2,
-        title: "MST Blockchain",
+        title: "Blockchain Development",
         description:
-            "Our flagship Layer 1 network - the foundation everything else is built on. Engineered for security, scalability, and real-world performance, MST Blockchain powers the ecosystem of tools and applications built around it. ",
-        href: "https://mstblockchain.com/",
+            "Build secure, scalable, and enterprise-ready blockchain solutions tailored to your business needs. From custom Layer 1 and Layer 2 networks to decentralized applications (dApps), smart contracts, and tokenized ecosystems, we help organizations transform ideas into production-ready Web3 platforms with performance, security, and long-term scalability at their core. ",
     },
     {
         icon: Blocks,
-        title: "BridgeKey",
+        title: "Cross-Chain Interoperability",
         description:
-            "A cross-chain bridging solution that enables secure, seamless asset transfers between MST Blockchain and other networks. Built for developers and platforms that need interoperability without compromising security.",
+            "Enable seamless communication between blockchain networks through our secure cross-chain interoperability services. We help businesses connect multiple blockchain ecosystems, transfer digital assets securely, and build interoperable Web3 applications that operate without network limitations.",
         accent: true,
-        href: "https://bridgekey.io/",
     },
     {
         icon: Code2,
-        title: "MST Academy",
+        title: "Blockchain Education & Training",
         description:
-            "Our education initiative. Built to help developers, validators, and blockchain enthusiasts learn to build on and contribute to the MST ecosystem, through accessible resources and hands-on learning.",
-        href: "https://staging-course.masterstroke.academy/",
+            "Empower your team with practical blockchain knowledge through Masterstroke Academy Our training programs combine technical expertise with hands-on learning, helping developers, businesses, and blockchain enthusiasts build confidently within the Web3 ecosystem.",
     }
 ];
 
@@ -44,7 +41,7 @@ export default function Services() {
                         <div className="inline-flex items-center gap-2 mb-4 lg:mb-5">
                             {/* <span className="w-1.5 h-1.5 rounded-full bg-red-500" /> */}
                             <span className="body-text text-[11px] font-bold tracking-[0.2em] text-red-500 uppercase">
-                                OUR TECHNOLOGY
+                                Our Services
                             </span>
                         </div>
                         <h2 className="section-heading text-[36px] sm:text-[44px] md:text-[52px] font-extrabold text-white leading-[1.1] lg:leading-[1.05] tracking-[-1px]">
@@ -65,14 +62,11 @@ export default function Services() {
                     {services.map((service, i) => {
                         const Icon = service.icon;
                         return (
-                            <a
+                            <div
                                 key={i}
-                                href={service.href}
-                                target={service.href !== "#" ? "_blank" : undefined}
-                                rel={service.href !== "#" ? "noopener noreferrer" : undefined}
                                 className={`
                   group relative flex flex-col p-7 min-h-[280px] h-full
-                  transition-colors duration-200 cursor-pointer decoration-none
+                  transition-colors duration-200 cursor-default
                   ${service.accent
                                         ? "bg-red-600 hover:bg-red-500"
                                         : "bg-[#181818] hover:bg-[#1f1f1f]"
@@ -85,10 +79,6 @@ export default function Services() {
                                         className={service.accent ? "text-white" : "text-red-500"}
                                         strokeWidth={1.5}
                                     />
-                                    <ArrowUpRight
-                                        size={16}
-                                        className={`opacity-0 group-hover:opacity-100 transition-opacity duration-200 ${service.accent ? "text-white" : "text-gray-500"}`}
-                                    />
                                 </div>
                                 <div className="flex-grow flex flex-col">
                                     <h3 className="section-heading text-[16px] font-bold text-white mb-2.5 leading-snug min-h-[48px] flex items-start">
@@ -98,7 +88,7 @@ export default function Services() {
                                         {service.description}
                                     </p>
                                 </div>
-                            </a>
+                            </div>
                         );
                     })}
                 </div>

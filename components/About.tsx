@@ -201,34 +201,34 @@ export default function About() {
             <div className="relative grid lg:grid-cols-2 min-h-[580px]">
 
                 {/* LEFT — dark half, flush to edge */}
-                <div className="relative bg-[#0d0d0d] flex flex-col justify-between px-6 sm:px-10 lg:px-16 py-12 lg:py-16 overflow-hidden">
+                <div className="relative bg-[#0d0d0d] flex flex-col justify-between items-center text-center px-6 sm:px-10 lg:px-16 py-12 lg:py-16 overflow-hidden">
 
                     {/* Red ambient light — top right bleeds toward the center seam */}
                     {/* <div className="absolute top-0 right-0 w-[380px] h-[380px] rounded-full bg-red-600 blur-[140px] opacity-20 pointer-events-none z-10" />
                     <div className="absolute bottom-0 left-0 w-[260px] h-[260px] rounded-full bg-red-900 blur-[120px] opacity-15 pointer-events-none z-10" /> */}
 
                     {/* Eyebrow */}
-                    <div className="relative z-20">
+                    <div className="relative z-20 flex flex-col items-center">
                         <div className="inline-flex items-center gap-2 mb-10">
                             {/* <span className="w-1.5 h-1.5 rounded-full bg-red-500" /> */}
-                            <span className="body-text text-[11px] font-bold tracking-[0.2em] text-red-500 uppercase">
+                            <span className="body-text text-[16px] font-bold tracking-[0.2em] text-red-500 uppercase">
                                 About Us
                             </span>
                         </div>
 
                         {/* Pull quote */}
-                        <p className="body-text text-[10px] font-bold tracking-[0.2em] text-gray-600 uppercase mb-5">
+                        {/* <p className="body-text text-[10px] font-bold tracking-[0.2em] text-gray-600 uppercase mb-5">
                             WHO WE ARE
-                        </p>
+                        </p> */}
                         <h3 className="section-heading text-[26px] sm:text-[30px] md:text-[36px] font-extrabold text-white leading-[1.2] tracking-[-0.5px] max-w-[340px]">
                             Engineering Trust Through Blockchain Innovation.
                         </h3>
                     </div>
 
                     {/* Bottom: year founded + a thin red rule */}
-                    <div className="relative z-20">
-                        <div className="h-px bg-white/[0.08] mb-8" />
-                        <div className="flex items-end justify-between">
+                    <div className="relative z-20 w-full flex flex-col items-center">
+                        <div className="h-px bg-white/[0.08] w-full mb-8" />
+                        <div className="flex flex-col items-center gap-5 w-full text-center">
                             <div>
                                 <p className="body-text text-[11px] text-gray-600 uppercase tracking-widest mb-1">Est.</p>
                                 <p className="section-heading text-[48px] font-extrabold text-white leading-none tracking-tight">
@@ -246,10 +246,10 @@ export default function About() {
                     </div>
                 </div>
 
-                <div className="relative flex flex-col justify-center px-6 sm:px-10 lg:px-16 py-12 lg:py-16 border-l border-gray-100 bg-white overflow-hidden isolate">
+                <div className="relative flex flex-col justify-center items-center text-center px-6 sm:px-10 lg:px-16 py-12 lg:py-16 border-l border-gray-100 bg-white overflow-hidden isolate">
                     <canvas ref={canvasRef} className="absolute inset-0 w-full h-full z-0 opacity-65 pointer-events-none" />
 
-                    <div className="relative z-20">
+                    <div className="relative z-20 flex flex-col items-center w-full">
                         {/* Heading */}
                         <h2 className="section-heading text-[36px] sm:text-[42px] md:text-[48px] lg:text-[56px] font-extrabold leading-[0.95] tracking-[-2px] mb-8">
                             <span className="text-black">About </span>
@@ -259,7 +259,7 @@ export default function About() {
                         </h2>
 
                         {/* Body */}
-                        <div className="body-text space-y-4 text-[14px] sm:text-[15px] text-gray-800 leading-[1.6] sm:leading-[1.75] max-w-[100%] sm:max-w-[460px] mb-10">
+                        <div className="body-text space-y-4 text-[14px] sm:text-[15px] text-gray-800 leading-[1.6] sm:leading-[1.75] max-w-[100%] sm:max-w-[460px] mx-auto mb-10 text-center">
                             <p>
                                 Masterstroke Technosoft Pvt. Ltd. develops foundational blockchain infrastructure
                                 designed to support the secure creation, exchange, and protection of digital value.
@@ -275,9 +275,9 @@ export default function About() {
                         </div>
 
                         {/* Highlights — left-bar list */}
-                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-5">
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-5 w-full">
                             {highlights.map(({ title }) => (
-                                <div key={title} className="flex items-center gap-3">
+                                <div key={title} className="flex items-center justify-center gap-3">
                                     <div className="w-0.5 h-5 bg-red-500 shrink-0 rounded-full" />
                                     <span className="body-text text-[13px] font-semibold text-gray-800">{title}</span>
                                 </div>
